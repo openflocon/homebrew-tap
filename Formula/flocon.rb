@@ -8,7 +8,7 @@
 class Flocon < Formula
   desc "Desktop companion to inspect and debug Android and Kotlin Multiplatform apps"
   homepage "https://openflocon.github.io/Flocon/"
-  version "2.0.2"
+  version "2.0.3"
   license "MIT"
 
   depends_on :linux
@@ -16,12 +16,12 @@ class Flocon < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/openflocon/Flocon/releases/download/2.0.2/Flocon-linux-x64.jar"
-      sha256 "f1152b29a0533dc27605d2a88bf736a0b5e81a65f19195c8c11fb15fdd84097a"
+      url "https://github.com/openflocon/Flocon/releases/download/2.0.3/Flocon-linux-x64.jar"
+      sha256 "886e921813b3089193df6b0ad1b8ea1512014d2bb421bbecdc8d73a45f7858db"
     end
     on_arm do
-      url "https://github.com/openflocon/Flocon/releases/download/2.0.2/Flocon-linux-arm64.jar"
-      sha256 "cef7013364353df97212c4e70d1a6113544a8f2179ab9142c793441835f4af78"
+      url "https://github.com/openflocon/Flocon/releases/download/2.0.3/Flocon-linux-arm64.jar"
+      sha256 "bb95a90058b9b2d370692e841f643fb82b6a6263ccafcdca85a90592b061585e"
     end
   end
 

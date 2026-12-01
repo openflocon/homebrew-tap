@@ -3,9 +3,9 @@
 cask "flocon" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.2"
-  sha256 arm:   "61d645d5bf14fdb576e53cd0af2c8348d544fe3342e93d18e9d2116d47ba94f0",
-         intel: "3826a6b2fbf8cc0b64ebec6d74b6d2a06c8fc42ef15f6efbbc7a6f5eb86c6d7f"
+  version "2.0.3"
+  sha256 arm:   "4262cc19f5589ed1a8b9a3af3b1dadf2dd8e1daa1a80a4f201db72823c19c092",
+         intel: "7bf3274ea9391b961b568417eba507536081425b8288f54ccc5452d1f210b088"
 
   url "https://github.com/openflocon/Flocon/releases/download/#{version}/Flocon-macos-#{arch}.dmg"
   name "Flocon"
